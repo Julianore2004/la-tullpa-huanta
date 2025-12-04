@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Tullpa - Restaurante Huanta</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+</head>
+<body>
+    <!-- Header -->
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <!-- Logo como imagen -->
+            <img src="images/logo.png" alt="La Tullpa - Restaurante Huanta" class="logo-img">
+            <div class="logo-text">
+                <h1>La Tullpa</h1>
+                <p class="subtitle">Restaurante - Huanta</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#comentarios">Comentarios</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+<!-- Hero Section con Banner -->
+<section class="hero" id="inicio">
+    <!-- Banner principal -->
+    <div class="hero-banner">
+        <div class="banner-content">
+            <h2 class="banner-title">Pescados & Mariscos Frescos</h2>
+            <p class="banner-subtitle">Disfruta de los mejores sabores del mar en Huanta</p>
+            <div class="banner-features">
+                <span><i class="fas fa-check"></i> Productos del día</span>
+                <span><i class="fas fa-check"></i> Cocina tradicional</span>
+                <span><i class="fas fa-check"></i> Ambiente familiar</span>
+            </div>
+            <a href="#reservas" class="btn-reserva">
+                <i class="fas fa-calendar-alt"></i> Reserva Ahora
+            </a>
+            <a href="#menu" class="btn-menu">
+                <i class="fas fa-utensils"></i> Ver Menú
+            </a>
+        </div>
+        <div class="banner-image">
+            <!-- Imagen del plato principal -->
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ceviche La Tullpa">
+        </div>
+    </div>
+    
+    <!-- Indicadores del banner -->
+    <div class="hero-indicators">
+        <div class="indicator active" data-slide="0"></div>
+        <div class="indicator" data-slide="1"></div>
+        <div class="indicator" data-slide="2"></div>
+    </div>
+    
+    <!-- Flechas de navegación -->
+    <button class="hero-arrow hero-arrow-left">
+        <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="hero-arrow hero-arrow-right">
+        <i class="fas fa-chevron-right"></i>
+    </button>
+</section>
+
+    <!-- Sobre Nosotros -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Nuestra Historia</h2>
+                <p>En <strong>La Tullpa</strong> nos especializamos en ofrecer los mejores pescados y mariscos frescos de la región, preparados con recetas tradicionales y un toque de innovación. Nuestro compromiso es brindar una experiencia gastronómica única en un ambiente acogedor y familiar.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-fish"></i>
+                        <h3>Productos Frescos</h3>
+                        <p>Pescados y mariscos del día</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Cocina Tradicional</h3>
+                        <p>Recetas auténticas de Huanta</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-wine-glass-alt"></i>
+                        <h3>Ambiente Familiar</h3>
+                        <p>Ideal para compartir en familia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú -->
+<section class="menu-section" id="menu">
+    <div class="container">
+        <div class="menu-header">
+            <h2 class="section-title">Nuestro Menú</h2>
+            <p class="section-subtitle">Descubre nuestra variedad de platos preparados con los mejores ingredientes</p>
+        </div>
+        
+        <div class="menu-categories">
+            <button class="category-btn active" data-category="all">
+                <i class="fas fa-th-large"></i> Todos
+            </button>
+            <button class="category-btn" data-category="especial">
+                <i class="fas fa-crown"></i> Especialidades
+            </button>
+            <button class="category-btn" data-category="plato-principal">
+                <i class="fas fa-utensils"></i> Platos Principales
+            </button>
+            <button class="category-btn" data-category="entrada">
+                <i class="fas fa-appetizer"></i> Entradas
+            </button>
+            <button class="category-btn" data-category="postre">
+                <i class="fas fa-ice-cream"></i> Postres
+            </button>
+            <button class="category-btn" data-category="bebida">
+                <i class="fas fa-glass-martini-alt"></i> Bebidas
+            </button>
+        </div>
+        
+        <div class="menu-container" id="menuGrid">
+            <!-- Los productos se cargarán dinámicamente organizados por categorías -->
+            <div class="loading">
+                <i class="fas fa-utensils fa-spin"></i>
+                <p>Cargando nuestro delicioso menú...</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Reservas -->
+    <section class="reserva-section" id="reservas">
+        <div class="container">
+            <h2 class="section-title">Reserva tu Mesa</h2>
+            <p class="section-subtitle">Garantiza tu espacio con un anticipo del 50%</p>
+            
+            <div class="reserva-container">
+                <div class="reserva-form">
+                    <form id="formReserva">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Correo electrónico *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono">Teléfono *</label>
+                                <input type="tel" id="telefono" name="telefono" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fecha">Fecha *</label>
+                                <input type="date" id="fecha" name="fecha" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="hora">Hora *</label>
+                                <input type="time" id="hora" name="hora" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="personas">Personas *</label>
+                                <select id="personas" name="personas" required>
+                                    <option value="1">1 persona</option>
+                                    <option value="2">2 personas</option>
+                                    <option value="3">3 personas</option>
+                                    <option value="4">4 personas</option>
+                                    <option value="5">5 personas</option>
+                                    <option value="6">6 personas</option>
+                                    <option value="7">7 personas</option>
+                                    <option value="8">8 o más personas</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="metodoPago">Método de pago del anticipo (50%) *</label>
+                            <div class="pago-options">
+                                <div class="pago-option">
+                                    <input type="radio" id="yape" name="metodoPago" value="Yape" required>
+                                    <label for="yape">
+                                        <i class="fas fa-mobile-alt"></i>
+                                        <span>Yape</span>
+                                    </label>
+                                </div>
+                                <div class="pago-option">
+                                    <input type="radio" id="tarjeta" name="metodoPago" value="Tarjeta">
+                                    <label for="tarjeta">
+                                        <i class="fas fa-credit-card"></i>
+                                        <span>Tarjeta</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="comentario">Comentarios adicionales</label>
+                            <textarea id="comentario" name="comentario" rows="3" placeholder="Alergias, preferencias especiales, etc."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="checkbox">
+                                <input type="checkbox" id="terminos" required>
+                                <label for="terminos">Acepto los términos y condiciones de reserva</label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Reservar Ahora</button>
+                    </form>
+                </div>
+                
+                <div class="reserva-info">
+                    <h3>Información de Reservas</h3>
+                    <ul>
+                        <li><i class="fas fa-clock"></i> <strong>Horario:</strong> Lunes a Domingo 12:00 pm - 10:00 pm</li>
+                        <li><i class="fas fa-users"></i> <strong>Capacidad:</strong> Grupos de hasta 20 personas</li>
+                        <li><i class="fas fa-calendar-alt"></i> <strong>Reservas:</strong> Recomendado con 24h de anticipación</li>
+                        <li><i class="fas fa-exclamation-circle"></i> <strong>Anticipo:</strong> 50% al realizar la reserva</li>
+                    </ul>
+                    
+                    <div class="pago-details">
+                        <h4>Detalles de pago:</h4>
+                        <div class="pago-method">
+                            <div class="yape-info">
+                                <h5><i class="fas fa-mobile-alt"></i> Yape</h5>
+                                <p><strong>Número:</strong> 961 349 697</p>
+                                <p><strong>Nombre:</strong> La Tullpa Restaurante</p>
+                                <small>Envía el comprobante al WhatsApp</small>
+                            </div>
+                            <div class="tarjeta-info">
+                                <h5><i class="fas fa-credit-card"></i> Tarjeta</h5>
+                                <p>Aceptamos Visa, MasterCard y American Express</p>
+                                <p>Pago seguro mediante enlace</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-info">
+                        <h4>Contacto:</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Av Mariscal Castilla 234, Huanta Ayacucho, Perú.</p>
+                        <p><i class="fas fa-phone"></i> 961 349 697</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comentarios -->
+    <section class="comentarios-section" id="comentarios">
+        <div class="container">
+            <h2 class="section-title">Opiniones de Nuestros Clientes</h2>
+            <p class="section-subtitle">Lo que dicen quienes nos visitan</p>
+            
+            <div class="comentarios-container">
+                <div class="comentarios-list" id="comentariosList">
+                    <!-- Los comentarios se cargarán dinámicamente -->
+                    <div class="loading">Cargando comentarios...</div>
+                </div>
+                
+                <div class="add-comentario">
+                    <h3>Deja tu Comentario</h3>
+                    <form id="formComentario">
+                        <div class="form-group">
+                            <label for="nombreComentario">Nombre *</label>
+                            <input type="text" id="nombreComentario" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emailComentario">Correo electrónico</label>
+                            <input type="email" id="emailComentario" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="calificacion">Calificación</label>
+                            <div class="rating">
+                                <input type="radio" id="star5" name="calificacion" value="5">
+                                <label for="star5"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star4" name="calificacion" value="4">
+                                <label for="star4"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star3" name="calificacion" value="3">
+                                <label for="star3"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star2" name="calificacion" value="2">
+                                <label for="star2"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star1" name="calificacion" value="1">
+                                <label for="star1"><i class="fas fa-star"></i></label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="comentarioTexto">Comentario *</label>
+                            <textarea id="comentarioTexto" name="comentario" rows="4" required placeholder="Comparte tu experiencia en La Tullpa..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Comentario</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>La Tullpa</h3>
+                    <p>Pescados & Mariscos Frescos</p>
+                    <p class="footer-address">
+                        <i class="fas fa-map-marker-alt"></i> Jr. Miguel Lazon 398, Huanta-Ayacucho, Perú.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#reservas">Reservas</a></li>
+                        <li><a href="#comentarios">Comentarios</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-phone"></i> 961 349 697</p>
+                    <p><i class="fas fa-envelope"></i> info@latullpa-huanta.com</p>
+                    <p><i class="fas fa-clock"></i> Lunes a Domingo: 12:00 - 22:00</p>
+                    
+                    <div class="social-icons">
+                       <a href="https://www.facebook.com/profile.php?id=61582544920248"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/latullpa_official/"><i class="fab fa-instagram"></i></a>
+                        <a href="961 349 697"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 La Tullpa - Restaurante Huanta. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/main.js"></script>
+    <script src="js/reserva.js"></script>
+    <script src="js/comentarios.js"></script>
+</body>
+</html>

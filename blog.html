@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - La Tullpa Restaurante Huanta</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header con Logo -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <!-- Logo como imagen -->
+                <img src="images/logo.png" alt="La Tullpa - Restaurante Huanta" class="logo-img">
+                <div class="logo-text">
+                    <h1>La Tullpa</h1>
+                    <p class="subtitle">Restaurante - Huanta</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#menu">Menú</a></li>
+                    <li><a href="index.html#reservas">Reservas</a></li>
+                    <li><a href="index.html#comentarios">Comentarios</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Blog Simple -->
+    <section class="hero hero-blog">
+        <div class="container">
+            <div class="hero-blog-content">
+                <h1>Blog Gastronómico</h1>
+                <p class="hero-subtitle">Consejos, recetas y novedades de La Tullpa</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Artículos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Categorías</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Lectores</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-blog-overlay"></div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-header">
+                <h2 class="section-title">Últimas Publicaciones</h2>
+                <p class="section-subtitle">Descubre el mundo de la gastronomía peruana con nosotros</p>
+            </div>
+            
+            <div class="blog-grid">
+                <!-- Artículos principales -->
+                <div class="blog-posts">
+                    <!-- Artículo 1 -->
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://www.supermasymas.com/blog/wp-content/uploads/2018/08/10074287883_028787568e_z.jpg" alt="Pescado fresco">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-calendar"></i> 15 Diciembre, 2023</span>
+                                <span><i class="far fa-user"></i> Chef Miguel</span>
+                                <span class="post-tag">Recetas</span>
+                            </div>
+                            <h3>La importancia del pescado fresco en nuestra cocina</h3>
+                            <p class="post-excerpt">
+                                En La Tullpa, nos enorgullece trabajar únicamente con pescados y mariscos frescos. 
+                                Nuestros proveedores locales nos garantizan productos del día, capturados de manera 
+                                sostenible en las costas peruanas. En este artículo te explicamos por qué la frescura 
+                                es fundamental para el sabor y la calidad de nuestros platos.
+                            </p>
+                            <p class="post-full">
+                                La frescura del pescado no solo afecta el sabor, sino también la textura y el valor nutricional. 
+                                Trabajamos directamente con pescadores artesanales que capturan el producto el mismo día que 
+                                llega a nuestra cocina. Este proceso garantiza que cada bocado sea una experiencia única.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <!-- Artículo 2 -->
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://imgmedia.buenazo.pe/1200x660/buenazo/original/2022/01/24/61eec2b43bef011bd01070fd.jpg" alt="Ceviche especial">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-calendar"></i> 10 Diciembre, 2023</span>
+                                <span><i class="far fa-user"></i> La Tullpa</span>
+                                <span class="post-tag">Novedades</span>
+                            </div>
+                            <h3>Nuevo plato especial: Ceviche de Conchas Negras</h3>
+                            <p class="post-excerpt">
+                                Hemos incorporado a nuestro menú un ceviche de conchas negras con un toque especial 
+                                de ají limo y cilantro orgánico. Este plato representa la fusión perfecta entre la 
+                                tradición cevichera peruana y la innovación que caracteriza a La Tullpa.
+                            </p>
+                            <p class="post-full">
+                                Las conchas negras son seleccionadas cuidadosamente por su tamaño y frescura. 
+                                Nuestro chef las combina con limón de Pica, ají limo orgánico y cebolla morada 
+                                para crear un equilibrio perfecto de sabores. Un plato que ya se ha convertido 
+                                en el favorito de nuestros clientes.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <!-- Artículo 3 -->
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/DD4JKENOKVGCRNSCZ6BPUQNCMI.jpg" alt="Maridaje de vinos">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-calendar"></i> 5 Diciembre, 2023</span>
+                                <span><i class="far fa-user"></i> Sommelier Ana</span>
+                                <span class="post-tag">Bebidas</span>
+                            </div>
+                            <h3>Maridaje perfecto: Vinos con pescados y mariscos</h3>
+                            <p class="post-excerpt">
+                                Elegir el vino adecuado para acompañar pescados y mariscos puede realzar 
+                                significativamente la experiencia gastronómica. En este artículo, nuestra sommelier 
+                                Ana te guía a través de las mejores combinaciones.
+                            </p>
+                            <p class="post-full">
+                                Para ceviches y tiraditos recomendamos vinos blancos jóvenes y frescos como Sauvignon Blanc 
+                                o Torrontés. Para platos más contundentes como arroz con mariscos, un Chardonnay con cuerpo 
+                                es ideal. Te enseñamos a combinar cada plato de nuestro menú con el vino perfecto.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <!-- Artículo 4 -->
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://dolcevita.ec/wp-content/uploads/2020/02/carta-carnes.jpg" alt="Parrilladas argentinas">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-calendar"></i> 30 Noviembre, 2023</span>
+                                <span><i class="far fa-user"></i> Chef Principal</span>
+                                <span class="post-tag">Especialidades</span>
+                            </div>
+                            <h3>Secretos de nuestras parrilladas argentinas</h3>
+                            <p class="post-excerpt">
+                                La Picanha Argentina se ha convertido en uno de nuestros platos estrella. 
+                                Te revelamos los secretos de cómo logramos esa jugosidad y sabor único que 
+                                tanto disfrutan nuestros clientes.
+                            </p>
+                            <p class="post-full">
+                                Utilizamos cortes premium de carne argentina, marinados por 24 horas con 
+                                especias especiales. La cocción a la parrilla con carbón de quebracho blanco 
+                                le da ese sabor ahumado característico. Cada corte se sirve en su punto 
+                                exacto de cocción, garantizando una experiencia gastronómica inolvidable.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <!-- Artículo 5 -->
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://www.telemundo.com/sites/nbcutelemundo/files/styles/focal-760x428/public/images/mpx/2024/07/29/35574511308-1080pnbcstations.jpg?ramen_itok=iqwQftIcTf" alt="Alitas picantes">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-calendar"></i> 25 Noviembre, 2023</span>
+                                <span><i class="far fa-user"></i> Chef de Salsas</span>
+                                <span class="post-tag">Salsas</span>
+                            </div>
+                            <h3>Creando nuestras salsas para alitas: Del Fuego Tullpa al Infierno</h3>
+                            <p class="post-excerpt">
+                                Nuestras alitas son famosas por sus salsas únicas. Desde la picante "Fuego Tullpa" 
+                                hasta la extrema "Infierno", te contamos cómo creamos estas deliciosas combinaciones.
+                            </p>
+                            <p class="post-full">
+                                Cada salsa es elaborada con ingredientes frescos y especias seleccionadas. 
+                                La "Fuego Tullpa" combina ají limo con un toque de miel, mientras que la "Infierno" 
+                                incluye 7 tipos diferentes de chiles. Un viaje de sabores que comienza suave y termina 
+                                con un desafío para los más valientes.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <!-- Artículo 6 -->
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://www.maga.gob.gt/wp-content/uploads/2024/02/Impulsan-alianzas-estrategicas-entre-productores-agricolas-locales-y-OPF-1.jpeg" alt="Ingredientes locales">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span><i class="far fa-calendar"></i> 20 Noviembre, 2023</span>
+                                <span><i class="far fa-user"></i> Administración</span>
+                                <span class="post-tag">Sostenibilidad</span>
+                            </div>
+                            <h3>Apoyando a productores locales: Nuestro compromiso con Huanta</h3>
+                            <p class="post-excerpt">
+                                En La Tullpa creemos en apoyar la economía local. Más del 80% de nuestros 
+                                ingredientes provienen de productores y agricultores de Huanta y alrededores.
+                            </p>
+                            <p class="post-full">
+                                Trabajamos directamente con agricultores de la zona para obtener verduras frescas, 
+                                con apicultores locales para nuestra miel y con pequeños productores para nuestras 
+                                hierbas aromáticas. Este compromiso no solo garantiza frescura, sino que también 
+                                contribuye al desarrollo económico de nuestra comunidad.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- Sidebar Actualizado -->
+                <aside class="blog-sidebar">
+                    
+                    
+                    <!-- Widget: Horarios Especiales -->
+                    <div class="sidebar-widget">
+                        <div class="widget-header">
+                            <i class="fas fa-clock"></i>
+                            <h3>Horarios Especiales</h3>
+                        </div>
+                        <div class="widget-content">
+                            <ul class="special-hours">
+                                <li>
+                                    <span>Martes de Parrilla</span>
+                                    <span>10% descuento</span>
+                                </li>
+                                <li>
+                                    <span>Miércoles de Ceviche</span>
+                                    <span>2x1 en ceviches</span>
+                                </li>
+                                <li>
+                                    <span>Jueves Familiar</span>
+                                    <span>Menú kids
+                                        <br></br> 
+                                        10% descuento</span>
+                                </li>
+                                <li>
+                                    <span>Sábado Musical</span>
+                                    <span>Tu Música </span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Widget: Galería de Instagram -->
+                    <div class="sidebar-widget">
+                        <div class="widget-header">
+                            <i class="fab fa-instagram"></i>
+                            <h3>#latullpa_official</h3>
+                        </div>
+                        <div class="widget-content">
+                            <div class="instagram-gallery">
+                                <div class="insta-item">
+                                    <img src="https://scontent.fayp1-1.fna.fbcdn.net/v/t39.30808-6/486730316_1306183201080184_8478244908954797963_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGcXxGiek8wUcUoHVpyu6bJqfmuG2kOLM-p-a4baQ4szxQZP4fN2vR0hAb4pqG8t7DwEAz7msXAAY2U6wVV-FGs&_nc_ohc=5jfHiwO1qQIQ7kNvwHS4RnM&_nc_oc=Adle-eSdKXOU0xnz-xAnVNX0OK3ihPyARviKZrqY7YFEFoF-uE_S2onwXioNhQpSq9Xwyp1FMC8oMq8Ltvh4Iv-4&_nc_zt=23&_nc_ht=scontent.fayp1-1.fna&_nc_gid=ZUpX4v_Zp-5fGwaLbRJLBA&oh=00_Afm3OHcc6WgaILrNLinQ_lyyPVWMGMTNwmxRq1onuSOqxQ&oe=6936757B" alt="Instagram 1">
+                                </div>
+                                <div class="insta-item">
+                                    <img src="https://scontent.fayp1-1.fna.fbcdn.net/v/t39.30808-6/486845913_1302873091411195_1404117101802754808_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEYN42-C0gQLLayY1Ay_wXrV9y7eb1wuotX3Lt5vXC6i7TDRa_-yyZ42XTWicEBZL10dv_bUOB5LWvBuODagTu0&_nc_ohc=TQLdYDjUbMMQ7kNvwHWwyN0&_nc_oc=Adm7XfR4Ts3S619NJCZDAHmp9pZxMtCFzWCMfZ1bH9kHIgm073iPhQfMRqz6Kj0S-jFW7WlelaLDDQVeZszzrw30&_nc_zt=23&_nc_ht=scontent.fayp1-1.fna&_nc_gid=IvYx0p6CjpujZlc1L2fWjA&oh=00_Afm9-pqx8aPCwTPI7mheDnFD0ZT41zX_VNztDBKgnMzzig&oe=6936DDDF">
+                                </div>
+                                <div class="insta-item">
+                                    <img src="https://scontent.fayp1-1.fna.fbcdn.net/v/t39.30808-6/482009357_9805167496263463_3191604786809404371_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGVCLPg_6I1Uh97HdWf4uj1FKkJ2HSw7CcUqQnYdLDsJxneP7UIUVLG05IKKQ1ncGX1m1h-RbY91bE4f_KNdCcq&_nc_ohc=jyFxnkpibrcQ7kNvwHP6w8k&_nc_oc=AdluJZulvVmcYZ8vPUGYsfGDEQHxjXD8dBLO9iLdZMulokdfjtR0P71eDf5NJzApRDxwqhBa15UiGeQoKq6Ica6B&_nc_zt=23&_nc_ht=scontent.fayp1-1.fna&_nc_gid=77S04Wbi1RLYHr9zyUfU1g&oh=00_Afm-7tlm4W2o2W_pdU-SzoojQKZ1ta0iK2H2wLxSiZcTcA&oe=69368A97" alt="Instagram 3">
+                                </div>
+                                <div class="insta-item">
+                                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Instagram 4">
+                                </div>
+                            </div>
+                            <a href="https://www.instagram.com/latullpa_official/" class="insta-follow">
+                                <i class="fab fa-instagram"></i> Síguenos en Instagram
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Widget: Próximos Eventos -->
+                    <div class="sidebar-widget">
+                        <div class="widget-header">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h3>Próximos Eventos</h3>
+                        </div>
+                        <div class="widget-content">
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="event-day">20</span>
+                                    <span class="event-month">DIC</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Noche de Parrilla Argentina</h4>
+                                    <p>Degustación especial con vinos</p>
+                                </div>
+                            </div>
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="event-day">24</span>
+                                    <span class="event-month">DIC</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Cena de Navidad</h4>
+                                    <p>Menú especial navideño</p>
+                                </div>
+                            </div>
+                            <div class="event-item">
+                                <div class="event-date">
+                                    <span class="event-day">31</span>
+                                    <span class="event-month">DIC</span>
+                                </div>
+                                <div class="event-info">
+                                    <h4>Fin de Año</h4>
+                                    <p>Cena y celebración</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Widget: Reservar -->
+                    <div class="sidebar-widget widget-reserva">
+                        <div class="widget-header">
+                            <i class="fas fa-calendar-check"></i>
+                            <h3>¿Quieres Reservar?</h3>
+                        </div>
+                        <div class="widget-content">
+                            <p>Asegura tu mesa en La Tullpa con nuestro sistema de reservas online.</p>
+                            <a href="index.html#reservas" class="btn-reserva-sidebar">
+                                <i class="fas fa-calendar-alt"></i> Reservar Ahora
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            
+          
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>La Tullpa</h3>
+                    <p>Pescados & Mariscos Frescos</p>
+                    <p class="footer-address">
+                        <i class="fas fa-map-marker-alt"></i> Jr. Miguel Lazon 398, Huanta-Ayacucho, Perú.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="index.html#menu">Menú</a></li>
+                        <li><a href="index.html#reservas">Reservas</a></li>
+                        <li><a href="index.html#comentarios">Comentarios</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-phone"></i> 961 349 697</p>
+                    <p><i class="fas fa-envelope"></i> info@latullpa-huanta.com</p>
+                    <p><i class="fas fa-clock"></i> Lunes a Domingo: 12:00 - 22:00</p>
+                    
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/profile.php?id=61582544920248"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/latullpa_official/"><i class="fab fa-instagram"></i></a>
+                        <a href="961 349 697"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 La Tullpa - Restaurante Huanta. Todos los derechos reservados.</p>
+                <p class="footer-credit">Diseñado con ❤️ para los amantes de la buena comida</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
